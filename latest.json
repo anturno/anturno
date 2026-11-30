@@ -1,29 +1,29 @@
 {
-  "version": "0.0.7",
+  "version": "0.0.8",
   "platforms": {
     "mac-arm64": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.7/Anturno-mac-arm64.zip",
-      "sha256": "89260d8494275e3cb327c20c3888b40a0700e36633efd0575b6a314e68976a07",
-      "size": 132767189
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.8/Anturno-mac-arm64.zip",
+      "sha256": "bc09f21261b34b5b56452eaa7ffbea208dcb5b4ba1dc9d7f3e932453801fc30c",
+      "size": 132812386
     },
     "linux-x64-appimage": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.7/Anturno-linux-x86_64.AppImage",
-      "sha256": "19245cd305a62f95706a4773b8bc5871257e6145446455ef38e7d16b1272e007",
-      "size": 144963002
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.8/Anturno-linux-x86_64.AppImage",
+      "sha256": "561b45e0582f47c3f435e3a7fff6deb339bc03380e31a6d85556a23ae57d6a26",
+      "size": 145003902
     },
     "linux-x64-deb": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.7/Anturno-linux-amd64.deb",
-      "sha256": "cc48fab12916d528482ea6de4c7ebc4ba3e17bb22ed0a0ab3aecbcd7089288d9",
-      "size": 115890036
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.8/Anturno-linux-amd64.deb",
+      "sha256": "5827a5b8ef18b8c6db88edff79a4aec4005233a2772c0a7afd5c7a705c3f1819",
+      "size": 115918348
     },
     "win-x64": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.7/Anturno-win-x64.zip",
-      "sha256": "0b8988059ad75e19802e58ba6ac8b6576dbee60ef7ad7004abeab0a8885c1c11",
-      "size": 164516379
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.8/Anturno-win-x64.zip",
+      "sha256": "c58c2fac166728b9f1e343053987ba8ee3557d4b60ded7c34ad87185a0c0852d",
+      "size": 164560576
     }
   },
-  "notes": "*November 29, 2026*\n\n- **Session folders.** File sessions in folders with New folder on the Sessions header or by dragging one session onto another, with Pinned as the first folder, and ask an agent to sort them for you.\n- **A clearer sidebar.** Sessions are grouped as in Home's Catch up, Needs you, Ready to review and Working, then your folders, and a session shows the same status chip everywhere.\n- **Pro and the cloud.** Pro is $20 a month in Settings → Plan, and runs your sessions on cloud machines, which the web app can start even when your Mac is off.\n- **Steer a running turn.** Send now on a queued message steers the turn the agent is already working on.\n- **More coding agents.** OpenCode, Grok Build, Pi, fx, Devin and Hermes run beside the others, and Settings → Providers can leave any agent out of the composer.\n- **A better Browser.** Search from the address bar, open a private tab for each workspace with ⌥⌘N, pick a search engine, and links open in one predictable place.\n- **Images in sessions.** A workspace's images show in the transcript and the Files tab.\n- **Faster diffs.** Long diffs in the Changes tab open much sooner.\n- **Tidier workspaces.** The Inbox is gone, and a workspace's More menu can remove it.",
-  "date": "2026-11-29T23:59:59.938Z",
+  "notes": "*November 30, 2026*\n\n- **Folders you can open.** A folder is a page of its own, with a breadcrumb, Back and Forward, and Sessions can be grouped by status, folder or date, with folders as cards that show what waits in them.\n- **Tidier folders in the sidebar.** Folders show what waits in them in their own colour, scroll in their own box with a count of how many more, and have a right-click menu.\n- **Mention folders.** @ in the composer finds folders as well as files.\n- **Visuals in replies.** An agent can answer with charts, stats and tables.\n- **Safer deletion.** Deleting a workspace or your account asks you to sign in with GitHub and confirm on one page before anything goes.\n- **Your account and your data.** Settings → Account can delete your account, and you can download a copy of what the service keeps or choose not to keep conversations in the cloud.\n- **Clearer usage data.** Usage data no longer goes under your GitHub login unless you turn on Link to my account, and the privacy policy and terms are linked from Settings and sign-in.\n- **Sessions stay in place.** Opening a session no longer moves it in the list; only new work does.",
+  "date": "2026-11-30T15:08:42.216Z",
   "cover": null,
-  "signature": "15HSIy60LohntiuwvdcPhOohYptIT9KkA+cxkOodkqiYVAC+uBIP74oxFe5MUgCuuxttV5UP5t0nHQ3Os/N2BQ=="
+  "signature": "hgeP3ttkYZ3eLf72UPxJS2r6bducMpLfbYoRczvXVOhwDjdsEmbm8t9+an6RYKngWSZ6m304pA0rHUdqeGgpAg=="
 }
