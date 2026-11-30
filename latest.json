@@ -1,29 +1,29 @@
 {
-  "version": "0.0.6",
+  "version": "0.0.7",
   "platforms": {
     "mac-arm64": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.6/Anturno-mac-arm64.zip",
-      "sha256": "c64c42eed01bb255acb8e7123ebd2878bf964e45efec32bdcc0258471a5f456d",
-      "size": 131817303
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.7/Anturno-mac-arm64.zip",
+      "sha256": "89260d8494275e3cb327c20c3888b40a0700e36633efd0575b6a314e68976a07",
+      "size": 132767189
     },
     "linux-x64-appimage": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.6/Anturno-linux-x86_64.AppImage",
-      "sha256": "11bf850f918c8ab38578a39c4f717196cf5b47419d9eebb85db15b26fa51cc35",
-      "size": 144020092
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.7/Anturno-linux-x86_64.AppImage",
+      "sha256": "19245cd305a62f95706a4773b8bc5871257e6145446455ef38e7d16b1272e007",
+      "size": 144963002
     },
     "linux-x64-deb": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.6/Anturno-linux-amd64.deb",
-      "sha256": "8f479cfad2b2eec8b9601d0cdd7651b1470f83f016d5b127ba79f270a3dc4391",
-      "size": 115294112
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.7/Anturno-linux-amd64.deb",
+      "sha256": "cc48fab12916d528482ea6de4c7ebc4ba3e17bb22ed0a0ab3aecbcd7089288d9",
+      "size": 115890036
     },
     "win-x64": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.6/Anturno-win-x64.zip",
-      "sha256": "00e622bca9dc78e657b3478c648e821f055ca22bd0ee686ad1ded8660bd699fc",
-      "size": 163608684
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.7/Anturno-win-x64.zip",
+      "sha256": "0b8988059ad75e19802e58ba6ac8b6576dbee60ef7ad7004abeab0a8885c1c11",
+      "size": 164516379
     }
   },
-  "notes": "*November 27, 2026*\n\n- **Agents in the sidebar.** A workspace can have several agents, each with its own memory: start one with New agent, turn a session into one, or call it with @Name from any session.\n- **Agents that suggest agents.** The daily report proposes specialised agents from the work you do in your own sessions.\n- **Agents read your sessions.** An agent you ask with @Name can read the factory's sessions and memory to answer.\n- **Usage data by account.** Once you sign in, usage data goes under your GitHub login, so we can see which features people use and where getting started gets stuck. Feedback stays anonymous, and Settings → General → Share usage data still turns it off.",
-  "date": "2026-11-27T14:59:16.707Z",
+  "notes": "*November 29, 2026*\n\n- **Session folders.** File sessions in folders with New folder on the Sessions header or by dragging one session onto another, with Pinned as the first folder, and ask an agent to sort them for you.\n- **A clearer sidebar.** Sessions are grouped as in Home's Catch up, Needs you, Ready to review and Working, then your folders, and a session shows the same status chip everywhere.\n- **Pro and the cloud.** Pro is $20 a month in Settings → Plan, and runs your sessions on cloud machines, which the web app can start even when your Mac is off.\n- **Steer a running turn.** Send now on a queued message steers the turn the agent is already working on.\n- **More coding agents.** OpenCode, Grok Build, Pi, fx, Devin and Hermes run beside the others, and Settings → Providers can leave any agent out of the composer.\n- **A better Browser.** Search from the address bar, open a private tab for each workspace with ⌥⌘N, pick a search engine, and links open in one predictable place.\n- **Images in sessions.** A workspace's images show in the transcript and the Files tab.\n- **Faster diffs.** Long diffs in the Changes tab open much sooner.\n- **Tidier workspaces.** The Inbox is gone, and a workspace's More menu can remove it.",
+  "date": "2026-11-29T23:59:59.938Z",
   "cover": null,
-  "signature": "j1XOdaIttkbca4KFg34SEPZjCc/SWlmbnx3l4RJlEZmFJR45RhaW1MYAeetkNYMMKBYfNmSlkTt47YPQOACeCw=="
+  "signature": "15HSIy60LohntiuwvdcPhOohYptIT9KkA+cxkOodkqiYVAC+uBIP74oxFe5MUgCuuxttV5UP5t0nHQ3Os/N2BQ=="
 }
