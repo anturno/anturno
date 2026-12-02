@@ -1,29 +1,39 @@
 {
-  "version": "0.0.8",
+  "version": "0.0.10",
   "platforms": {
     "mac-arm64": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.8/Anturno-mac-arm64.zip",
-      "sha256": "bc09f21261b34b5b56452eaa7ffbea208dcb5b4ba1dc9d7f3e932453801fc30c",
-      "size": 132812386
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.10/Anturno-mac-arm64.zip",
+      "sha256": "c6475f9f9d3bff9a981551f0aba814e94d5586407c28f3587bb747e1a63b0533",
+      "size": 131389431
     },
     "linux-x64-appimage": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.8/Anturno-linux-x86_64.AppImage",
-      "sha256": "561b45e0582f47c3f435e3a7fff6deb339bc03380e31a6d85556a23ae57d6a26",
-      "size": 145003902
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.10/Anturno-linux-x86_64.AppImage",
+      "sha256": "f091298087eae808854d07fe98bd6b8e6703e3610eb9ebd1e20868cc57ab1d27",
+      "size": 143679648
     },
     "linux-x64-deb": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.8/Anturno-linux-amd64.deb",
-      "sha256": "5827a5b8ef18b8c6db88edff79a4aec4005233a2772c0a7afd5c7a705c3f1819",
-      "size": 115918348
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.10/Anturno-linux-amd64.deb",
+      "sha256": "4ddabccaa363539041558063dbabefaf65c90e7650215904147463aa71b8180b",
+      "size": 115141152
+    },
+    "linux-arm64-appimage": {
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.10/Anturno-linux-arm64.AppImage",
+      "sha256": "06e584a2311bc40f06e363a28f01546b03759f5d7c5e17157e248d895232fe56",
+      "size": 144274433
+    },
+    "linux-arm64-deb": {
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.10/Anturno-linux-arm64.deb",
+      "sha256": "3166a333ee20e98bdde2d02b75cc4ee116cb1236ac1518d3b57fd9a756cf1685",
+      "size": 109053244
     },
     "win-x64": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.8/Anturno-win-x64.zip",
-      "sha256": "c58c2fac166728b9f1e343053987ba8ee3557d4b60ded7c34ad87185a0c0852d",
-      "size": 164560576
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.10/Anturno-win-x64.zip",
+      "sha256": "74b485cff529e084328dba5f13e121086353a867bbc6cb74f9dfbf0e391e4202",
+      "size": 163206903
     }
   },
-  "notes": "*November 30, 2026*\n\n- **Folders you can open.** A folder is a page of its own, with a breadcrumb, Back and Forward, and Sessions can be grouped by status, folder or date, with folders as cards that show what waits in them.\n- **Tidier folders in the sidebar.** Folders show what waits in them in their own colour, scroll in their own box with a count of how many more, and have a right-click menu.\n- **Mention folders.** @ in the composer finds folders as well as files.\n- **Visuals in replies.** An agent can answer with charts, stats and tables.\n- **Safer deletion.** Deleting a workspace or your account asks you to sign in with GitHub and confirm on one page before anything goes.\n- **Your account and your data.** Settings → Account can delete your account, and you can download a copy of what the service keeps or choose not to keep conversations in the cloud.\n- **Clearer usage data.** Usage data no longer goes under your GitHub login unless you turn on Link to my account, and the privacy policy and terms are linked from Settings and sign-in.\n- **Sessions stay in place.** Opening a session no longer moves it in the list; only new work does.",
-  "date": "2026-11-30T15:08:42.216Z",
+  "notes": "*December 2, 2026*\n\n- **Background output.** A dev server or watcher the agent left running shows its latest output as it streams, next to its time and Stop.\n- **A computer for each session starts in seconds.** On Boat each session's computer is a copy of one already set up with your repository and its dependencies, so it's ready at once instead of being set up from scratch.\n- **Files settings.** Settings → Files sets autosave, word wrap, the code's size and whether dotfiles and ignored files show in the tree.\n- **Links open beside the chat.** A link in a message opens in a new tab of the session's browser, a pull request in Review, and a right-click offers the default browser or a copy.\n- **Comments and checkboxes in Markdown.** Comment on any paragraph of a Markdown file's preview, tick its tasks in the file, drag a zoomed image to pan, and add a file to the chat from its right-click menu.\n- **Cloud sessions start with their dependencies.** A cloud computer uses the version your repository pins to install them, so a session has them from its first turn and leaves the lockfile as it is.",
+  "date": "2026-12-02T17:55:29.275Z",
   "cover": null,
-  "signature": "hgeP3ttkYZ3eLf72UPxJS2r6bducMpLfbYoRczvXVOhwDjdsEmbm8t9+an6RYKngWSZ6m304pA0rHUdqeGgpAg=="
+  "signature": "a9RRm+T2I9FPzUbpbYGyD2ni7eAjfouLtIqrWVbs1CnpThgyaI56najVAhPjN4FM7MiBMtvVYypLdmCKLgv9Dw=="
 }

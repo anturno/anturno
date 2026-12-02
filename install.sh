@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 # Copyright (C) 2026 Anturno
 #
-# Installs Anturno on a Mac (Apple silicon) or on Linux (x64):
+# Installs Anturno on a Mac (Apple silicon) or on Linux (x64 or arm64):
 #
 #     curl -fsSL https://download.anturno.cloud/install.sh | sh
 #
@@ -10,9 +10,7 @@
 # against the release's SHA256SUMS, and installs it:
 #
 #   Mac     Anturno.app into /Applications, or ~/Applications when that isn't
-#           writable, then opens it. The app is not notarized; curl doesn't
-#           mark what it downloads with com.apple.quarantine, so Gatekeeper
-#           doesn't stop its first open. Its updates download inside the app.
+#           writable, then opens it. Its updates download inside the app.
 #   Linux   the .deb through apt where there is apt (it asks for your password
 #           once), else the AppImage into ~/.local/share/anturno with a menu
 #           entry and an `anturno` command. Both update themselves.
@@ -99,16 +97,17 @@ install_mac() {
 }
 
 install_deb() {
-  download Anturno-linux-amd64.deb
+  deb="Anturno-linux-$DEB_ARCH.deb"
+  download "$deb"
   # apt reads a local package as its own user: the folder must be readable.
   chmod 755 "$tmp"
-  chmod 644 "$tmp/Anturno-linux-amd64.deb"
+  chmod 644 "$tmp/$deb"
   # Under `curl | sh` the script is stdin: apt mustn't read it. sudo asks on the terminal all the same.
   if [ "$(id -u)" = 0 ]; then
-    apt-get install -y "$tmp/Anturno-linux-amd64.deb" </dev/null
+    apt-get install -y "$tmp/$deb" </dev/null
   else
     say "Installing with apt: it asks for your password."
-    sudo apt-get install -y "$tmp/Anturno-linux-amd64.deb" </dev/null
+    sudo apt-get install -y "$tmp/$deb" </dev/null
   fi
   say "Installed Anturno. Open it from your app menu."
 }
@@ -118,9 +117,10 @@ install_appimage() {
   dir="$home/anturno"
   mkdir -p "$dir" "$HOME/.local/bin" "$home/applications" "$home/icons/hicolor/256x256/apps"
 
-  download Anturno-linux-x86_64.AppImage
-  chmod 755 "$tmp/Anturno-linux-x86_64.AppImage"
-  mv -f "$tmp/Anturno-linux-x86_64.AppImage" "$dir/Anturno.AppImage"
+  image="Anturno-linux-$APPIMAGE_ARCH.AppImage"
+  download "$image"
+  chmod 755 "$tmp/$image"
+  mv -f "$tmp/$image" "$dir/Anturno.AppImage"
   ln -sf "$dir/Anturno.AppImage" "$HOME/.local/bin/anturno"
   curl -fsL -o "$home/icons/hicolor/256x256/apps/anturno.png" "$SITE/icon.png" || true
   cat >"$home/applications/anturno.desktop" <<EOF
@@ -143,7 +143,12 @@ EOF
 case "$(uname -s)" in
   Darwin) install_mac ;;
   Linux)
-    [ "$(uname -m)" = x86_64 ] || fail "is built for x64 Linux only, for now."
+    # electron-builder's spellings of each architecture, in the release's file names.
+    case "$(uname -m)" in
+      x86_64 | amd64) DEB_ARCH=amd64 APPIMAGE_ARCH=x86_64 ;;
+      aarch64 | arm64) DEB_ARCH=arm64 APPIMAGE_ARCH=arm64 ;;
+      *) fail "is built for x64 and arm64 Linux." ;;
+    esac
     if command -v apt-get >/dev/null 2>&1 && command -v dpkg >/dev/null 2>&1; then
       install_deb
     else
