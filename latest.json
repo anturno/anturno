@@ -1,39 +1,39 @@
 {
-  "version": "0.0.11",
+  "version": "0.0.12",
   "platforms": {
     "mac-arm64": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.11/Anturno-mac-arm64.zip",
-      "sha256": "4de192776c72bd1884959e89a34f51366a3e4c62e7267ad6326ab8f0176ed2c4",
-      "size": 132048370
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.12/Anturno-mac-arm64.zip",
+      "sha256": "9b1aa5be52ccdf948cb05a86474ed8ed41da4d917b7c02dcd9c5e5558940f463",
+      "size": 132059243
     },
     "linux-x64-appimage": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.11/Anturno-linux-x86_64.AppImage",
-      "sha256": "46400136b23f0695549b3b666e868509ffb6b7b5a67617152f833ded3ed5a849",
-      "size": 145044251
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.12/Anturno-linux-x86_64.AppImage",
+      "sha256": "0f68b519e97646a1740053e6b00530e589dffccf11faab1d1f1b6c8ee8ea7988",
+      "size": 145056694
     },
     "linux-x64-deb": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.11/Anturno-linux-amd64.deb",
-      "sha256": "1e4a0b2d1bdc6268efb8d961dae622556c94f8a56ccabed38dd09c0cc904b2ba",
-      "size": 116266804
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.12/Anturno-linux-amd64.deb",
+      "sha256": "ba0d13eee4830a16d361698d4eba7ff7a6bcfc5f8f05b34c262093fe6ba98b31",
+      "size": 116263052
     },
     "linux-arm64-appimage": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.11/Anturno-linux-arm64.AppImage",
-      "sha256": "a39b2a375741422d0d5dc9a6667dd8a6ca20006bcd001c0eb43cc3f2f3c05f5b",
-      "size": 145418529
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.12/Anturno-linux-arm64.AppImage",
+      "sha256": "02119a0e93e633376a5d329b01d79346f3f369eed163a5ad09565660fd160cb5",
+      "size": 145431066
     },
     "linux-arm64-deb": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.11/Anturno-linux-arm64.deb",
-      "sha256": "020838d8bb58a7575eb2085eddb5f1ddd8c5f6cde39f36abb780f9bdbfd7966f",
-      "size": 109946144
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.12/Anturno-linux-arm64.deb",
+      "sha256": "40eed409cdc45129e28f8d4aa36b594e9692970d6dec0ccb04c6d74c973e3e3e",
+      "size": 109935876
     },
     "win-x64": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.11/Anturno-win-x64.zip",
-      "sha256": "1ebb9fae7a6f85d2fb33e095bfb7b23d7e4bd7bcfc4e3781304e70f157da3955",
-      "size": 164086995
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.12/Anturno-win-x64.zip",
+      "sha256": "0800ac421e9bdfe0b138bc4005c33e4fc4146b9506b82f3261851818f2dc691d",
+      "size": 164097135
     }
   },
-  "notes": "*December 3, 2026*\n\n- **The Linear agent runs in the cloud, with Pro.** Each issue delegated to it starts a session on a cloud computer of the workspace, which works it end to end there; Settings → Linear shows the way to Pro or the cloud when the workspace is missing either.\n- **Cloud computers go when their work lands.** A cloud computer is deleted within about a minute of its sessions' pull requests merging on GitHub, rather than kept for a day.\n- **Open a cloud session's app from anywhere.** A server a cloud session runs now shows in its Running list with a private link that opens the page on any device, your phone included.\n- **Four plans.** Free, Pro from $20 with three levels of cloud credits (Pro, Pro+ and Max), Team at $40 a member and Enterprise, compared on the pricing page and linked from Settings → Billing.\n- **Agents on cloud computers.** An agent on a cloud computer no longer waits forever on a dev server that is slow to start: it hears it still starts and checks again, its settings, issues and archive tools work there too, and it can open and drive the desktop app on the computer's screen to try a change.\n- **More of a cloud session from your Mac.** On a session running on a cloud computer you can now rename, archive and fork it, edit its files, revert its changes, start or dismiss the sessions it suggests, and play the proof shots and clips its agent takes, as on a session on your Mac.\n- **Same context window in the cloud.** A session on a cloud computer now uses the context window you set for Claude Code on your Mac, for each model too, rather than the model's full window.\n- **Queued messages in the cloud.** On a session running on a cloud computer, Send now, Edit, delete, Take back and stopping work in the background now act on it there, from your Mac or a browser, as they do on a session on your Mac.\n- **Context on cloud computers.** The context window card on a session running on a cloud computer now shows what fills the window and your plan's limits, as it does for a session on your Mac.\n- **Provider accounts.** A Cursor account signed in after it first read as signed out now shows as Ready, the default account can be renamed, and an added account shows its Remove button on hover.\n- **Cloud pull requests you can trust.** A pull request opened from a session follows the repository's pull request template and takes a commit's title rather than the branch's name; pull requests an agent opens show on its session again; a cloud session's branch reads conflicts against GitHub's latest base and Resolve conflicts pushes the merge; and a cloud session's row stops saying open once its pull request is merged or closed.",
-  "date": "2026-12-03T10:19:16.157Z",
+  "notes": "*December 3, 2026*\n\n- **AI & Agents.** Settings → Providers is now AI & Agents, where you pick, sign in and update the coding agents.\n- **Every skill in the cloud.** A cloud session gets all your skills, however many, those in ~/.claude/skills too, and hears the issues a message tags and its folder's instructions, as on the Mac.\n- **Asks that wait don't time out.** An agent that starts a cloud session now waits for your Start, however long you take, instead of failing after five minutes.\n- **Cloud computers stop when the work is done.** A cloud computer sleeps once its session has opened its pull request and left nothing uncommitted, and is deleted as soon as that pull request merges.\n- **Rename, fork and archive cloud sessions from the sidebar.** A session on a cloud computer now offers Rename, Fork and Archive in its menu, done on that computer, and its fork opens at once.\n- **Cloud sessions open at once.** Going back to a cloud session shows its chat straight away and fetches only what changed since, on the Mac and in the browser.\n- **Cloud branches.** A cloud session no longer takes the name of a branch already on GitHub, nor an old merged pull request of that name as its own, which showed its work as merged when it was on no remote.\n- **A sleeping cloud computer wakes as you type.** Starting a message in a session whose cloud computer sleeps wakes it, so it's running by the time you send.\n- **Faster switching in the browser.** With your Mac's window open in a browser, a session you had open there shows at once while the Mac sends the latest.",
+  "date": "2026-12-03T13:41:19.450Z",
   "cover": null,
-  "signature": "y+6omiYTvlrtEXByRpMKPH9TBOtlzL4YekDZzE2/9X+J/9mgxvu69dSWC3vAtwr59Gb9d3W4/NAzLdBenzm4Bw=="
+  "signature": "Usf78fjhfiXlUwRKpRCNu36Wf/y4V3zAzDJ8BX0zp2TLAMLFctqO8dOqA7O0jkpIW9uGI5fZfNkAJe7/wyvJBA=="
 }
