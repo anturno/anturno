@@ -1,39 +1,39 @@
 {
-  "version": "0.0.12",
+  "version": "0.0.20",
   "platforms": {
     "mac-arm64": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.12/Anturno-mac-arm64.zip",
-      "sha256": "9b1aa5be52ccdf948cb05a86474ed8ed41da4d917b7c02dcd9c5e5558940f463",
-      "size": 132059243
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.20/Anturno-mac-arm64.zip",
+      "sha256": "46a66d8314805907787e3f6e00e2c3939eb859c6fe26597e39ed6eb3fbc65446",
+      "size": 132629143
     },
     "linux-x64-appimage": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.12/Anturno-linux-x86_64.AppImage",
-      "sha256": "0f68b519e97646a1740053e6b00530e589dffccf11faab1d1f1b6c8ee8ea7988",
-      "size": 145056694
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.20/Anturno-linux-x86_64.AppImage",
+      "sha256": "2e0f4c2964f6d960a7deaff1d0889d6c17ef7838519ad152ca0dad9a35b9e6bf",
+      "size": 145856365
     },
     "linux-x64-deb": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.12/Anturno-linux-amd64.deb",
-      "sha256": "ba0d13eee4830a16d361698d4eba7ff7a6bcfc5f8f05b34c262093fe6ba98b31",
-      "size": 116263052
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.20/Anturno-linux-amd64.deb",
+      "sha256": "d12c7f0bcc3cac5f5d892dda32e490534b01e76f78992c6dd547a06b783e1b2b",
+      "size": 115823252
     },
     "linux-arm64-appimage": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.12/Anturno-linux-arm64.AppImage",
-      "sha256": "02119a0e93e633376a5d329b01d79346f3f369eed163a5ad09565660fd160cb5",
-      "size": 145431066
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.20/Anturno-linux-arm64.AppImage",
+      "sha256": "41fe811497e3fe7b9cfaa295f79b1e1983cd48196cb4359f407c9a7247b68a6f",
+      "size": 146281575
     },
     "linux-arm64-deb": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.12/Anturno-linux-arm64.deb",
-      "sha256": "40eed409cdc45129e28f8d4aa36b594e9692970d6dec0ccb04c6d74c973e3e3e",
-      "size": 109935876
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.20/Anturno-linux-arm64.deb",
+      "sha256": "0452f2b0b2254b3ec66ac6ff14d4288015329677031ad3a323703287d91f6967",
+      "size": 109431532
     },
     "win-x64": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.12/Anturno-win-x64.zip",
-      "sha256": "0800ac421e9bdfe0b138bc4005c33e4fc4146b9506b82f3261851818f2dc691d",
-      "size": 164097135
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.20/Anturno-win-x64.zip",
+      "sha256": "cd1c099ed48e9236cb497b5360a5258068025d95b2553d0abc0126e4295fe2a0",
+      "size": 164874484
     }
   },
-  "notes": "*December 3, 2026*\n\n- **AI & Agents.** Settings → Providers is now AI & Agents, where you pick, sign in and update the coding agents.\n- **Every skill in the cloud.** A cloud session gets all your skills, however many, those in ~/.claude/skills too, and hears the issues a message tags and its folder's instructions, as on the Mac.\n- **Asks that wait don't time out.** An agent that starts a cloud session now waits for your Start, however long you take, instead of failing after five minutes.\n- **Cloud computers stop when the work is done.** A cloud computer sleeps once its session has opened its pull request and left nothing uncommitted, and is deleted as soon as that pull request merges.\n- **Rename, fork and archive cloud sessions from the sidebar.** A session on a cloud computer now offers Rename, Fork and Archive in its menu, done on that computer, and its fork opens at once.\n- **Cloud sessions open at once.** Going back to a cloud session shows its chat straight away and fetches only what changed since, on the Mac and in the browser.\n- **Cloud branches.** A cloud session no longer takes the name of a branch already on GitHub, nor an old merged pull request of that name as its own, which showed its work as merged when it was on no remote.\n- **A sleeping cloud computer wakes as you type.** Starting a message in a session whose cloud computer sleeps wakes it, so it's running by the time you send.\n- **Faster switching in the browser.** With your Mac's window open in a browser, a session you had open there shows at once while the Mac sends the latest.",
-  "date": "2026-12-03T13:41:19.450Z",
+  "notes": "*December 10, 2026*\n\n- **Updates reach every computer again.** The last few versions didn't publish; this one brings all their changes to Mac, Linux and Windows.",
+  "date": "2026-12-10T10:15:34.830Z",
   "cover": null,
-  "signature": "Usf78fjhfiXlUwRKpRCNu36Wf/y4V3zAzDJ8BX0zp2TLAMLFctqO8dOqA7O0jkpIW9uGI5fZfNkAJe7/wyvJBA=="
+  "signature": "l/0snh0gV0acOSkKIVcgX8UD0+hydZSeQchcA4f6447AkoYee74QylTlDQiCTSwCykip/JxJL/CI2F6kNp9kDg=="
 }
