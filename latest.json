@@ -1,39 +1,39 @@
 {
-  "version": "0.0.27",
+  "version": "0.0.28",
   "platforms": {
     "mac-arm64": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.27/Anturno-mac-arm64.zip",
-      "sha256": "0e902d699413a4f0a3a714dbafc62b8fc92d67288f3f7f1d953477d35cfaba63",
-      "size": 141100658
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.28/Anturno-mac-arm64.zip",
+      "sha256": "8e9a7364f574863843267048a28401cdb55753e7320fef4194cfb349b10fb182",
+      "size": 141219109
     },
     "linux-x64-appimage": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.27/Anturno-linux-x86_64.AppImage",
-      "sha256": "69c081486efcfc98bb3eea9b1126abecf007ff63bac1f38bdbb5d120382d2058",
-      "size": 150428139
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.28/Anturno-linux-x86_64.AppImage",
+      "sha256": "3a16986739e2791c806ec1f0c5fc007eb917bed296f433457b60d6fe8ec9d3cf",
+      "size": 150538934
     },
     "linux-x64-deb": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.27/Anturno-linux-amd64.deb",
-      "sha256": "ff25675e6d2c914956675795ff47b2be8032e42c16dd2958ce5da0ef83ccec0a",
-      "size": 118331600
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.28/Anturno-linux-amd64.deb",
+      "sha256": "4edc8cc0354bdda88314ac81e7db0f8b3dfad45e101c112bbb83bc8a68574a5e",
+      "size": 118311992
     },
     "linux-arm64-appimage": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.27/Anturno-linux-arm64.AppImage",
-      "sha256": "cde4f824c9391d806a47d4962528592450e17ee8136d5860af2e7166ea688beb",
-      "size": 150753644
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.28/Anturno-linux-arm64.AppImage",
+      "sha256": "74238cd198a432e992882da02d1d0ab5d41ec0d3c2797cd4ac3f432960fed39b",
+      "size": 150864409
     },
     "linux-arm64-deb": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.27/Anturno-linux-arm64.deb",
-      "sha256": "8a7893a30af0af537f8e3a25ea07955ef3e6add49fbaf5b2844a3e0ab2a13934",
-      "size": 111929356
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.28/Anturno-linux-arm64.deb",
+      "sha256": "53afe54f0bb8488a565699ed9b11eed4f196812d9c04cb5e8a85834cda9fa5b6",
+      "size": 112121320
     },
     "win-x64": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.27/Anturno-win-x64.zip",
-      "sha256": "ca9080bf40830fc69ffd3b7b218d89c48e0434a86d661d88a2ef153d7b955119",
-      "size": 169219488
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.28/Anturno-win-x64.zip",
+      "sha256": "0e98e2d2aad87bda7df9f0aed6fda7bd710a6a18ff38520065db05b36f55c45a",
+      "size": 169334667
     }
   },
-  "notes": "*December 19, 2026*\n\n- **Tidier faces.** The people who have a session open sit in one stack with their count, and the face under the pointer comes forward.\n- **Home holds still.** Switching to Home no longer replays the Anturno mark's entrance, so the mark doesn't blink on every tab switch.\n- **Softer corners.** Buttons, fields, rows, menus, cards and dialogs take Arc's rounder corners, the same for each kind of shape everywhere in the app.\n- **Steadier faces.** People's pictures fade in over their initials, which stay where a picture can't load, in Members, Teams, Audit logs, Sessions and Share.\n- **Clearer empty panels.** Changes and Files say when there's nothing to show the way the other side-panel tabs do, with an icon, a title and what to do next.\n- **Restart when you’re ready.** Follow download and verification progress, choose Later to keep working, and review unsaved file edits before Anturno restarts.\n- **Workspace menu.** The workspace menu has the same corners in dark themes as in Light.\n- **Quicker link previews.** Once one preview is open, moving to the next link opens its preview almost at once.\n- **Mac updates resume after interruptions.** Turn on Download Updates Automatically in the Anturno menu to get releases in the background and restart when you’re ready.",
-  "date": "2026-12-19T14:00:34.549Z",
+  "notes": "*December 19, 2026*\n\n- **Plans on sign-in.** On Free, signing in or opening the app shows the paid plans, once a visit, with Continue on Free to carry on.\n- **Menus and hover cards no longer flash black in the dark themes on the Mac.** They open and close without passing through a dark slab.\n- **A session's hover card shows its title in light mode again.** The sidebar's card had left its first line blank, and it now wears the same surface as the app's other hover cards.\n- **Signing in from the browser.** The Mac app waits on your browser with Waiting for browser…, the tab ends on You're signed in, and Anturno comes to the front in your first workspace, with no workspace to pick.\n- **Toasts and cards settle cleanly on dark glass.** A toast waiting behind the deck no longer shows its edge, a session's hover card grows out of its row, and menu hovers keep their own tone in the dark tints.\n- **No workspace picker.** Signing in with several workspaces opens the one you used last; the workspace menu has the others.\n- **A quieter Home.** A new session opens on the mark and one quiet line, \"Where should we start?\", over the composer.\n- **Simpler checkout menu.** Worktree and Local checkout no longer carry a line of explanation beneath them.\n- **Hovers show on every surface in the dark theme.** A hovered row in a menu or popover lifts instead of sinking, and toasts and the composer's menus no longer flash black on the Mac.\n- **Calls grouped as Tembo does.** A run of calls reads \"Ran 7 commands\", \"Read and searched files\" or \"Edited files and ran commands\", and each command by what it does, as \"Ran the demo script\".\n- **Menus that open on hover highlight the row under the pointer again.** The workspace menu and the tabs menu showed no hover background.\n- **Setup after sign-in.** A new workspace starts with four short steps: name it, connect GitHub, invite your team and bring your AI subscription, each skippable.\n- **One account per person.** Signing in with Google or an email code for the first time, with an address your GitHub account already uses, now asks you to continue with GitHub instead of making a second, empty account.\n- **Sign in with Clerk on Anturno's page.** The web sign-in is Clerk's own, in Anturno's card, with Google, GitHub or a code sent to your email, and Settings → Profile → Sign-in and security manages your email addresses, connected accounts and two-step verification.\n- **Get notified.** In a browser, Home offers to turn on notifications, and Not now asks again after a day, then a week.\n- **Work in asks only where.** On Cloud the panel now asks for the project and branch, as Tembo's does: the computer, size and reach follow their defaults, and the pull request switch moved to the / menu.",
+  "date": "2026-12-19T21:03:06.247Z",
   "cover": null,
-  "signature": "+t2X3yhZaTfCVgsm54OIAyUgjcI9wwoJ/OUsRcSlWsXxfZE+hmS5aDBPU+cUXAgd8qKwywpWUjmboaut5XBKBQ=="
+  "signature": "vBa1tIPmXT+SLZPpwYw1YaU7yuTrDGrTelLQBGEIu44TkW2obhkjdmyqqKnEcREwEpj3DsPl2/3O2Sd95Q6uBQ=="
 }
