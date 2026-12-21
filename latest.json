@@ -1,39 +1,39 @@
 {
-  "version": "0.0.30",
+  "version": "0.0.31",
   "platforms": {
     "mac-arm64": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.30/Anturno-mac-arm64.zip",
-      "sha256": "41d2de1bb2acd13bf8960922cadb6dcdf5fdf9f012b50457ae2dc41705124ec0",
-      "size": 140653039
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.31/Anturno-mac-arm64.zip",
+      "sha256": "ddad6784890a2dbe142c8f9ea77a7b9a45576ac291359bbbf6caf23055d70194",
+      "size": 140688563
     },
     "linux-x64-appimage": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.30/Anturno-linux-x86_64.AppImage",
-      "sha256": "e67d99fe36add91dc161f51c847d9e763e7c1a277c0ec2457426dd0da3179df9",
-      "size": 150629294
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.31/Anturno-linux-x86_64.AppImage",
+      "sha256": "b0c3313df3abcc90d514067bf53af5f4b4d5bddd9ecaa9632e1b9c0a8c59aaf1",
+      "size": 150658029
     },
     "linux-x64-deb": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.30/Anturno-linux-amd64.deb",
-      "sha256": "098efbaaefe1c7c3568326605e862385d96bc048e8b627b3424d00bcd5fb3c5a",
-      "size": 118222668
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.31/Anturno-linux-amd64.deb",
+      "sha256": "5be898d3baf53c8693637537d39a714ec73ee3d8ef733ab1bed1868b763fe284",
+      "size": 118392540
     },
     "linux-arm64-appimage": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.30/Anturno-linux-arm64.AppImage",
-      "sha256": "90588d02ddab55e3fa2330faccda2c7516edc651a2eddd95e1998649ec8acc55",
-      "size": 150873255
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.31/Anturno-linux-arm64.AppImage",
+      "sha256": "4531d3357e93d9f146c9e38933a6355fe0befbe1462d990432e93dc0a243536c",
+      "size": 150897682
     },
     "linux-arm64-deb": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.30/Anturno-linux-arm64.deb",
-      "sha256": "8320633f9c266baba30e8ee964272bd09c059cc659c4b3bf2ef9f2a56844fba3",
-      "size": 111878932
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.31/Anturno-linux-arm64.deb",
+      "sha256": "a128a46a3aac6a879d86bef4f26fa8c662b1ecb263e3ca8b883c25330799a1a1",
+      "size": 111865096
     },
     "win-x64": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.30/Anturno-win-x64.zip",
-      "sha256": "f23c25be24273ee38941061527d02da2bd692d4365413633405b33817f28a199",
-      "size": 169337014
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.31/Anturno-win-x64.zip",
+      "sha256": "c0d512ff10b84e9d0286564f745e4114c681958b452c6408b51710a2efce7fb6",
+      "size": 169366170
     }
   },
-  "notes": "*December 21, 2026*\n\n- **Keyboard shortcuts is gone from Settings.** Help → Keyboard shortcuts opens the list of shortcuts instead.\n- **The Mac's local window asks you to sign in when its sign-in is gone.** It no longer opens on a Home that can't start work.\n- **Opening a session shows its skeleton.** A cloud session opened for the first time no longer flashes Home and slides its composer down: it opens docked, with a placeholder transcript until its own arrives.\n- **A sign-in that keeps moving.** The sign-in's glow now pulses as the loading screen's does.\n- **Insights match the web app.** The desktop app's Insights now shows People, Teams and Repositories beside Overview and Models, as the web app does.\n- **Signing out of the Mac's local window leads to sign-in.** It no longer stays on a workspace that can't send.\n- **Sign-in without a detour.** The Mac app's sign-in no longer offers Work on This Mac.\n- **GitLab and Bitbucket in the Mac app.** Settings → Connected accounts in the Mac app's window now lists the workspace's GitLab projects and Bitbucket repositories, as the web app does.\n- **Every pull request a session opens shows on it.** A pull request its agent opened through a script or another tool now shows on the session too, in any repository, once GitHub confirms it was opened while that command ran.\n- **Secrets on cloud computers.** An agent on a cloud computer asks for a missing token in its own session: you paste it in the composer's card, it goes sealed to that computer and the agent gets it at once as a file only it reads, and Save keeps it for the workspace's cloud computers.\n- **Work in chip.** In dark themes the Work in chip takes the same fill as the + button instead of sinking into the composer.\n- **Workspace skills on the Mac.** Settings → Skills in the desktop app's own window shows the workspace's shared skills to add, edit and share, beside this Mac's own installed skills and plugins.\n- **Workspace pictures.** The desktop app's window now shows the picture you upload for a workspace, in the switcher and in Settings → General.\n- **See a cloud computer's desktop.** Computer → Desktop streams the cloud computer's whole screen live, where you can click and type, or open it in a tab of its own.\n- **Background tasks read in words.** A task the agent leaves running shows its description, and its command opens from it rather than sitting on the row; while it runs, its clock and Stop are only in the line over the composer.\n- **Share connectors from the Mac app.** The Mac app's Connectors now has Share… for the workspace's connectors, as the web app does, for whoever manages connections.\n- **Flat buttons.** Buttons and menus no longer cast a drop shadow in the Light theme, matching the rest of the app.\n- **Profile card lines up.** In Settings → Profile, the card beside About you now matches the height of its rows.\n- **Cloud sessions follow your repository's cloud rules.** An agent on a cloud computer can now tell it isn't on your Mac, so instructions written for the cloud, such as opening a pull request instead of committing to main, apply there.\n- **Flat composer.** The message box no longer has a soft shadow around it in the Light theme.\n- **Auto is gone from the model picker.** The composer no longer offers Auto, which had Claude Haiku pick each new session's model; sessions start on the model you choose.\n- **Blackout by default.** A dark window now opens in Blackout; Black and Frost stay in Settings → Appearance, and picking one keeps it.",
-  "date": "2026-12-21T10:24:02.781Z",
+  "notes": "*December 21, 2026*\n\n- **Room under Pinned.** Sessions in Pinned and in folders no longer touch the card above them.\n- **GitHub opens in your browser.** Connecting GitHub or choosing its repositories from the Mac app no longer replaces the app's window with GitHub's page.\n- **Memory holds more.** Every new session now reads up to about 4K tokens of the workspace's memory, twice the room it had.\n- **Aligned Work in.** The Device and Branch icons line up with the project's icon.\n- **Connector logos.** Every connector in the catalog now shows its own logo, GitLab, Bitbucket and Tavily among them, instead of the generic MCP mark.\n- **Pull request links open in Review.** A pull request link in a cloud session's reply opens in Review, merged and closed ones too, instead of failing in the Browser tab.\n- **Model providers shows only what works.** On Anturno's cloud, Settings → Models → Model providers now lists just the Grok Build and Cursor keys; the other providers are off for now.\n- **Appshot shortcut.** Settings no longer has a row to change the Appshot shortcut.",
+  "date": "2026-12-21T12:15:41.118Z",
   "cover": null,
-  "signature": "5iqAr6M3xrczNuGbhRduW89UfdckuBn4FDFa7RkA/B9fI7go7Qe36pYwL51B7DUVtDXNWVpHLOcq4DEwSIl9Cg=="
+  "signature": "oINAaSit06ueDUttFXBqnEvdm89JStIt5JQtdMobh9YyeZtbONtGpdv+3YoHtp5N6uVcPemjGveRXm5IOwwgDg=="
 }
