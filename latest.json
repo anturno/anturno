@@ -1,39 +1,39 @@
 {
-  "version": "0.0.35",
+  "version": "0.0.36",
   "platforms": {
     "mac-arm64": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.35/Anturno-mac-arm64.zip",
-      "sha256": "e7f389a187cfd7d3218ea3feb033b27379dd1935888d97fe67dd43123f27c66d",
-      "size": 157662199
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.36/Anturno-mac-arm64.zip",
+      "sha256": "038787db1f21ac331fb42da7a076405fa34caef539d02786a3c558ca086405b7",
+      "size": 160341515
     },
     "linux-x64-appimage": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.35/Anturno-linux-x86_64.AppImage",
-      "sha256": "ed2d2a9023cb407604ceef0c0d19f75d456b0557ad1b6c4219b33849656ca8c8",
-      "size": 137287136
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.36/Anturno-linux-x86_64.AppImage",
+      "sha256": "c4a5f0d1c05acb5b90fda5ef903ad9672c64835ed1d64399aa5a0b81e4b2ad9f",
+      "size": 142190811
     },
     "linux-x64-deb": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.35/Anturno-linux-amd64.deb",
-      "sha256": "916828163922001f5185c67339f1befdbc4860e015b6a21e909b8e491a853ba6",
-      "size": 110130740
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.36/Anturno-linux-amd64.deb",
+      "sha256": "c6da604686d4d3dee6f7f2e998a141b9d1485615f8bc204dfe8f0f53c61358df",
+      "size": 114080312
     },
     "linux-arm64-appimage": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.35/Anturno-linux-arm64.AppImage",
-      "sha256": "6096b146f462112fe935e344bb0583a8386a7b1aa8c90da768a04a41fd2625b8",
-      "size": 137530733
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.36/Anturno-linux-arm64.AppImage",
+      "sha256": "e555ba2e4246f5c432cce3ec1e640c609b859ff528d6393870b06e89c5eac34c",
+      "size": 142257996
     },
     "linux-arm64-deb": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.35/Anturno-linux-arm64.deb",
-      "sha256": "ade834bfaeb3981ea4a39faa2f19c376e6dca56cd61483d881fe396931bbab05",
-      "size": 103586676
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.36/Anturno-linux-arm64.deb",
+      "sha256": "2f10df7922497454f075f7350c52b823be42d4641352eddf970314b7a8a6e33b",
+      "size": 107244256
     },
     "win-x64": {
-      "url": "https://github.com/anturno/anturno/releases/download/v0.0.35/Anturno-win-x64.zip",
-      "sha256": "b15d7409596351f110592813cfc40684a0bdddc60e780ea0c6e1f46a67ab4c8b",
-      "size": 155903546
+      "url": "https://github.com/anturno/anturno/releases/download/v0.0.36/Anturno-win-x64.zip",
+      "sha256": "78818fb0b05431ae345386a958cfed074facd50c2f00a6fb930fa2c7d4523221",
+      "size": 158016323
     }
   },
-  "notes": "*December 26, 2026*\n\n- **Answers stay with their session.** With **Keep conversations in the cloud** off, a session’s last answer is no longer kept in the cloud either, and Slack gets a link to it instead.\n- **Clearer reasons.** A cloud session that stops to ask for a yes no longer points to a page that is gone, and Usage says in one sentence which agents reported no cost or tokens.\n- **Deleted sessions.** Deleting a session also deletes the copy of its work kept on GitHub.\n- **Connect a tool with a command.** **Add custom** in Connectors now takes a command, which runs beside each cloud session as a user of its own with only the variables you name.\n- **GitHub in Connectors.** GitHub is listed with your other services, and opens its setup in Connected accounts.\n- **Connected accounts opens faster.** It asks the service for your sign-ins once instead of one by one.\n- **Reopened pull requests.** A pull request that was closed, reopened and then merged now shows as merged on its session, and its cloud computer is freed.\n- **Open a teammate’s running app.** Anyone a cloud session is shared with can now open its running apps, from the Browser tab or by their link.\n- **Connect Postgres.** A new card in Connectors lets agents in cloud sessions answer questions from your Postgres data.\n- **Light themes are easier to read.** Descriptions, small labels and placeholders are darker, and meet the accessibility standard for contrast.\n- **Terminals say why they won't open.** When terminals are off on the computer a session runs on, the panel says so in full and where to turn them on.\n- **Easier to read code and small labels.** Words in a diff, the terminal's bright colours, the effort beside the model and the count of merged pull requests stand out more from what is behind them.",
-  "date": "2026-12-26T11:48:00.283Z",
+  "notes": "*December 27, 2026*\n\n- **Working sessions stay in their folder.** A session keeps its place in its folder while its agent works, and a closed folder shows that work is under way inside.\n- **Anturno brand guide.** Copy examples for the site, posts, app and docs, or download the voice guide and press copy with the brand kit.\n- **Workspaces are kept apart.** On your Mac, an agent can't open your other workspaces' files, sessions, usage or skills. What you type in one workspace no longer shows in another, and an API key works in one workspace.\n- **Softer backgrounds in the brand kit.** Product illustrations and campaign cards now blur the texture behind each panel while keeping text and controls sharp.\n- **A face for Bots.** Bots now sits under Review in the sidebar, with a small face like the ones your Bots wear for its icon.\n- **New plans.** Lite is $1 for your first 7 days, then $20 a month for one person with $20 of cloud usage. Pro is $60 for up to 5 people with $90, and Max is $200 for up to 10 with $400. Anturno now needs a plan to run agents, and cloud usage reads in dollars.\n- **Browse the brand guide.** Jump to any chapter from the visual index and download campaign artwork with matching captions.\n- **Anturno brand kit.** Download the identity board, three launch posts and two posters from the brand page.\n- **Canvas.** Turn on Design in the composer and the agent draws your screens live on a board beside the chat, where you can edit them by hand, click through them, draw on them, ask for variants, copy and paste frames or screenshots, line several up, bring in Figma frames and save them as code or pictures.\n- **Stopped means stopped.** A turn you stop shows as stopped on your other devices, instead of telling them it's done.\n- **A simpler brand kit.** Campaign artwork now pairs short headlines with Anturno’s brushed gradients, and launch cards show the workspace, branches and merge.\n- **See which repositories are ready for agents.** Settings → Repositories runs each one on a clean copy, shows what gets in an agent's way, and starts a session to fix it.\n- **Linking a server is enough to start.** Where there are no cloud computers, the web app no longer asks for the Mac app on every visit once a server is linked.\n- **Reconnecting Macs.** A Mac that lost its connection as it saved a session no longer sends that change over and over, which could stop new sessions from starting.\n- **Only your workspace's connectors.** Claude Code sessions now use the connectors set in Anturno, not the ones from your claude.ai account or your own Claude Code: add any you want to keep in Settings.\n- **Pick folders without leaving the app.** Type a path or walk through your folders, see which are repositories, and check several at once.\n- **A project's folders on your Mac.** Open a project to pick the folder that holds its repositories, or clone the missing ones, and keep the same project when you switch between Cloud and This Mac.\n- **A project from a folder.** Choose a folder on your Mac and New project takes the repositories in it, then change a repository's folder, see when one has moved, and clone into the same place each time.\n- **A “Needs you” notification now stays until you read the session.** One sent while the app was closed could disappear when the agent stopped waiting for your answer.\n- **A connector belongs to one workspace.** Your other workspaces no longer see or use it, and one added on your Mac joins its workspace as a personal connection your teammates can't use. One that several workspaces shared is off until you turn it on where it belongs.\n- **Commands run from the first message.** /goal and the agent's other commands now work in a new chat, with files attached too, and show in blue as you type them.\n- **Folders as cards.** A folder in the sidebar is now one card around its name and its sessions, with every title and status mark on the same line, and a working session shows its mark beside its title.\n- **Agents can test any desktop app.** An agent can open an app you build with GTK, Qt or SwiftUI, use it by clicking, typing and choosing from its menus, and read what each step changed.\n- **Set up a project on your Mac.** Pick a project and Anturno asks for the folders it lacks, one repository at a time: choose it, or clone it and see how far it is, with Cancel.\n- **Steering lands right away.** A message you send into a running turn is read within seconds, and Claude Code's command goes on in the background; Codex first gives a command it has just started up to 30 seconds.\n- **A shorter model list.** In Settings, Default agent's list of models no longer fills the window, and it opens at the model you chose.\n- **Faster browser testing.** Each step an agent takes in its browser can now say what it changed on the page and which errors it caused, in place of a second look.\n- **A steady Working label.** A working session's status holds one colour in the sidebar, its hover card and the Sessions page, without the shimmer.\n- **Send a message safely.** The public API takes a message once when you send it again with the same key after a lost response.\n- **Clearer usage data.** It now includes your browser, the kind of device and what first led you to Anturno, and Share usage data still turns it all off.\n- **Several repositories on your Mac.** Add more folders to a linked Mac, then run a project with all its repositories locally or pick the ones a session works in.\n- **Connectors stay in their workspace.** A workspace signed in to its own Notion, or any other service, now uses that account on your Mac, and a sign-in made in one workspace never moves to another.\n- **A solid window in the dark.** The desktop no longer shows through the Mac app in any dark theme, Frost included.",
+  "date": "2026-12-27T22:01:29.193Z",
   "cover": null,
-  "signature": "Yl2TD/joIcNI4+reRjv+ivNkwtalfHDzFclRfxVsAMcky/4M4XuwU+ser6bq98i21ixwvzq9eCFjVk9iP24eCQ=="
+  "signature": "ZKkxrOoym3A1jncf40X8ZiOL3qdLuzZVQgZLh0zyGL2RSL25kPu6UuZdgcFNdeAwtzV6JDkJ2Ho+t7eFn030Dg=="
 }
